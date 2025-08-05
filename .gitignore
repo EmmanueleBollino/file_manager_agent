@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+.env/
+
+# Environment variables
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# macOS / Linux / Windows system files
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# MyPy / Pylint
+.mypy_cache/
+.pytype/
+pylint-report.txt
+
+# Logs and local configs
+*.log
+*.sqlite3
+local_settings.py
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+
+# PyInstaller
+*.spec

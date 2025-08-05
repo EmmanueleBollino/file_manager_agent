@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "file_manager": {
+            "command": "<FULL_PATH>\\Agentic\\.venv\\Scripts\\python.exe",
+            "args": [
+                "<FULL_PATH>\\Agentic\\server\\mcp_server.py"
+            ],
+            "env": {
+                "PYTHONPATH": "<FULL_PATH>\\Agentic"
+            }
+        }
+    }
+}
